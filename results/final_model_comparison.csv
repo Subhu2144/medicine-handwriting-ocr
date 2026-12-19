@@ -1,0 +1,5 @@
+Model,CER,WER,Exact Match (%),Case-insensitive Exact Match (%)
+TrOCR-base-handwritten,0.6854,1.7144,4.5767,9.3822
+Qwen2-VL-2B-Instruct,0.7083,1.219,18.9931,32.9519
+Qwen2.5-VL-3B-Instruct (Base),0.5164,0.9079,12.36,21.4
+Qwen2.5-VL-3B-Instruct (LoRA Fine-tuned),0.2534,0.6244,37.99,50.46
