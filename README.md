@@ -42,3 +42,10 @@ All results use the 874-image validation split.
 
 ```bash
 python predict.py --images <DIR> --lexicon <FILE> --out preds.csv
+## AI Tools and Compute Disclosure
+
+- ChatGPT was used for coding assistance, debugging, implementation guidance, and documentation support.
+- Model training and inference were performed using open-weight models and free Google Colab GPU compute (NVIDIA T4).
+- No paid AI model APIs were used for model training or inference.
+- Libraries used include PyTorch, Transformers, PEFT, and Accelerate.
+- Reinforcement learning was documented as a proposed pipeline but was not executed.
